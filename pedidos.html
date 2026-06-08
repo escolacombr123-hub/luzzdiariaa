@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Envie seu pedido de oração, ajuda ou agradecimento — Luz Diária." />
+  <title>Pedidos — Luz Diária</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  <meta name="theme-color" content="#1a1a1a" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">✦</span>
+        <span class="logo-text">Luz Diária</span>
+      </a>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="pedidos.html" class="nav-link active">Pedidos</a>
+        <a href="sobre.html" class="nav-link">Sobre</a>
+        <a href="liturgia.html" class="nav-link">Liturgia</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container narrow">
+      <h1 class="page-title">Envie seu pedido</h1>
+      <p class="page-subtitle">
+        Compartilhe seu coração. Envie seu pedido de oração e receberá o apoio em oração de uma comunidade que ama.
+      </p>
+
+      <form id="pedido-form" class="form-card">
+        <div class="form-header">
+          <div class="form-icon">📝</div>
+          <div>
+            <h2 class="form-title">Compartilhe Sua intenção</h2>
+            <p class="form-description">Preencha abaixo</p>
+          </div>
+        </div>
+
+        <div class="form-divider"></div>
+
+        <div class="form-section">
+          <div class="form-group">
+            <label for="nome" class="form-label-icon"> Seu nome</label>
+            <input type="text" id="nome" name="nome" required placeholder="Como podemos te chamar?" class="form-input" />
+          </div>
+
+          <div class="form-group">
+            <label for="tipo" class="form-label-icon"> Tipo de pedido</label>
+            <div class="select-wrapper">
+              <select id="tipo" name="tipo" required class="form-select">
+                <option value="oracao"> Pedido de Oração</option>
+              </select>
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="mensagem" class="form-label-icon"> Sua intenção</label>
+          <textarea id="mensagem" name="mensagem" rows="6" required placeholder="Conte-nos como podemos orar por você..." class="form-textarea"></textarea>
+          <small class="form-counter"><span id="char-count">0</span>/500 caracteres</small>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-block btn-submit">
+           Enviar Pedido
+        </button>
+
+        <p class="form-footer">Suas informações são privadas e sagradas para nós.</p>
+      </form>
+
+      <div id="success-message" class="success-message hidden">
+        <h2>Pedido Enviado com Sucesso!</h2>
+        <p>Seu pedido foi registrado. Estaremos em oração por você.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-verse">"A graça do Senhor Jesus Cristo seja com todos vós."</p>
+      <p class="footer-ref">Apocalipse 22,21</p>
+     <p class="footer-copy">© <span id="year"></span> Luz Diária — Tudo para maior glória de Deus.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

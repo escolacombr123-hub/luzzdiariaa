@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Luz Diária — Receba mensagens cristãs inspiradoras e envie seu pedido de oração." />
+  <title>Luz Diária — Uma palavra de Deus, no tempo certo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png" />
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
+  
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">✦</span>
+        <span class="logo-text">Luz Diária</span>
+      </a>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html" class="nav-link active">Início</a>
+        <a href="pedidos.html" class="nav-link">Pedidos</a>
+        <a href="sobre.html" class="nav-link">Sobre</a>
+        <a href="liturgia.html" class="nav-link">Liturgia</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="badge">✦ Palavra para hoje</span>
+      <h1 class="hero-title">
+        Uma palavra de Deus,<br/>
+        no tempo certo
+      </h1>
+      <p class="hero-subtitle">
+        Quando o coração está cansado, quando a alma precisa de fortaleza,
+        quando a esperança emurchece — o Senhor tem uma palavra preparada para você.
+        Uma mensagem na hora certa, um verso que toca a alma, uma lembrança de que
+        você nunca está sozinho. Receba a graça que transforma vidas.
+      </p>
+     
+    </div>
+  </section>
+
+  <!-- Gerador -->
+  <section id="generator" class="generator-section">
+    <div class="container">
+      <div class="generator-card">
+        <div id="copy-feedback" class="copy-feedback hidden">✓ Copiado com sucesso!</div>
+        <div class="blur-circle blur-1"></div>
+        <div class="blur-circle blur-2"></div>
+
+        <!-- Estado inicial -->
+        <div id="initial-state" class="initial-state">
+         
+          <h2>Pronto para receber sua palavra?</h2>
+          <p>
+            Clique abaixo. Que o Espírito
+            Santo fale com você através dessa mensagem.
+          </p>
+          <button id="generate-btn" class="btn btn-primary btn-lg">
+             Receber Mensagem
+          </button>
+        </div>
+
+        <!-- Estado da mensagem (oculto inicialmente) -->
+        <div id="message-state" class="message-state hidden">
+          <div class="quote-mark">❝</div>
+          <blockquote id="verse-text"></blockquote>
+          <cite id="verse-reference"></cite>
+          <div class="divider"></div>
+          <div class="action-buttons">
+            <button id="copy-message-btn" class="btn btn-secondary" title="Copiar mensagem">
+               Copiar
+            </button>
+            <button id="new-message-btn" class="btn btn-secondary">
+               Nova Mensagem
+            </button>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recursos -->
+  <section class="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Como Funciona a Luz Diária</h2>
+        <p>Uma experiência simples, mas profunda, de conexão com Deus</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="card-accent"></div>
+          <h3 class="feature-title">Mensagens Inspiradas</h3>
+          <p>Versículos da biblícos e frases cristãs — o Senhor quer falar com você.</p>
+          
+        </div>
+        <div class="feature-card">
+          <div class="card-accent"></div>
+          <h3 class="feature-title">Reflexão Diária</h3>
+          <p>Uma palavra especial para iluminar seu dia — trazendo paz ao seu coração.</p>
+         
+        </div>
+        <div class="feature-card">
+          <div class="card-accent"></div>
+          <h3 class="feature-title"> Pedidos de Oração</h3>
+          <p>Compartilhe suas intenções conosco — queremos rezar por você.</p>
+          
+        </div>
+        <div class="feature-card">
+          <div class="card-accent"></div>
+          <h3 class="feature-title">Espaço de Encontro com Deus</h3>
+          <p>Um espaço para oração e reflexão — conectando você a Deus no dia a dia.</p>
+         
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimunho -->
+  <section class="testimonial-section">
+    <div class="container narrow">
+      <div class="testimonial-card">
+        <div class="quote-icon">❝</div>
+        <p class="testimonial-text">
+          Uma palavra de Deus é como a chuva que cai sobre a terra seca — traz vida onde havia apenas deserto.
+          Que a Luz Diária seja instrumento desse consolador que é o Espírito Santo.
+        </p>
+        <p class="testimonial-author">— Inspirado em Isaías 55,10-11</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-verse">"A graça do Senhor Jesus Cristo seja com todos vós."</p>
+      <p class="footer-ref">Apocalipse 22,21</p>
+      <p class="footer-copy">© <span id="year"></span> Luz Diária — Tudo para maior glória de Deus.</p>
+    </div>
+  </footer>
+
+  <script src="messages.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
